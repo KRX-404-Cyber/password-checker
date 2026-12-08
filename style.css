@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#05050c;color:#fff;font-family:system-ui,sans-serif;display:flex;justify-content:center;padding:24px}
+.card{max-width:560px;width:100%;background:#0d0d1a;border:1px solid #222;border-radius:16px;padding:28px}
+.hello{text-align:center;letter-spacing:4px;color:#00ff78;font-weight:800;margin:0}
+h1{text-align:center;font-size:28px;line-height:1.2}
+h1 span{color:#ff2e88}
+.sub{text-align:center;color:#aaa}
+label{display:block;margin:18px 0 6px;font-weight:700}
+.row{display:flex;gap:8px}
+input{flex:1;padding:12px;border-radius:10px;border:1px solid #333;background:#05050c;color:#fff;font-size:16px}
+button{cursor:pointer;border:0;border-radius:10px;padding:12px 16px;font-weight:700}
+#toggle{background:#222;color:#fff}
+.bar{height:12px;background:#222;border-radius:99px;margin:18px 0 8px;overflow:hidden}
+#fill{height:100%;width:0%;background:#ff2e2e;transition:width .3s,background .3s}
+.score{margin:4px 0}
+#time{color:#00ff78;min-height:20px}
+#checks{list-style:none;padding:0}
+#checks li{padding:6px 0;color:#888}
+#checks li::before{content:"✗ ";color:#ff2e2e}
+#checks li.ok{color:#00ff78}
+#checks li.ok::before{content:"✓ ";color:#00ff78}
+#random{width:100%;background:#ff2e88;color:#fff;margin-top:12px}
+#generated{word-break:break-all;background:#05050c;border:1px dashed #333;border-radius:10px;padding:12px;min-height:20px}
+footer{text-align:center;color:#888;margin-top:24px;font-size:14px}
+footer a{color:#00ff78}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRX_404 — Password Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <p class="hello">HELLO FRIEND.</p>
+  <h1>🔐 Ton mot de passe est-il <span>sécurisé</span> ?</h1>
+  <p class="sub">Teste-le ici, en direct. <strong>Rien n'est envoyé, rien n'est enregistré</strong> — tout se passe dans ton navigateur.</p>
+
+  <label for="pwd">Ton mot de passe</label>
+  <div class="row">
+    <input type="password" id="pwd" placeholder="Tape ton mot de passe..." autocomplete="off">
+    <button id="toggle" type="button" aria-label="Afficher le mot de passe">👁️</button>
+  </div>
+
+  <div class="bar"><div id="fill"></div></div>
+  <p class="score"><span id="score">0</span>/100 — <strong id="verdict">Tape un mot de passe pour commencer</strong></p>
+  <p id="time"></p>
+
+  <ul id="checks">
+    <li data-check="length">Au moins 12 caractères</li>
+    <li data-check="lower">Une minuscule (a-z)</li>
+    <li data-check="upper">Une majuscule (A-Z)</li>
+    <li data-check="digit">Un chiffre (0-9)</li>
+    <li data-check="symbol">Un symbole (!@#$…)</li>
+    <li data-check="common">Pas un mot de passe courant (123456, password…)</li>
+  </ul>
+
+  <button id="random" type="button">🎲 Génère-moi un mot de passe fort</button>
+  <p id="generated"></p>
+
+  <footer>
+    <p>Par <strong>KRX_404</strong> — Dans l'ombre, je construis ma force. Le sommet, rien de moins.</p>
+    <p><a href="https://github.com/KRX-404-Cyber">github.com/KRX-404-Cyber</a></p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
