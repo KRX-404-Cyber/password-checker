@@ -7,32 +7,51 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="card">
-  <p class="hello">HELLO FRIEND.</p>
-  <h1>🔐 Ton mot de passe est-il <span>sécurisé</span> ?</h1>
-  <p class="sub">Teste-le ici, en direct. <strong>Rien n'est envoyé, rien n'est enregistré</strong> — tout se passe dans ton navigateur.</p>
+<canvas id="rain"></canvas>
+<div class="scan"></div>
 
-  <label for="pwd">Ton mot de passe</label>
-  <div class="row">
-    <input type="password" id="pwd" placeholder="Tape ton mot de passe..." autocomplete="off">
-    <button id="toggle" type="button" aria-label="Afficher le mot de passe">👁️</button>
-  </div>
+<header class="top">
+  <span class="logo">KRX_404<span class="cursor">_</span></span>
+  <span class="status"><i></i> SYSTEM ONLINE</span>
+</header>
 
-  <div class="bar"><div id="fill"></div></div>
-  <p class="score"><span id="score">0</span>/100 — <strong id="verdict">Tape un mot de passe pour commencer</strong></p>
-  <p id="time"></p>
+<main>
+  <p class="hello" data-text="HELLO FRIEND.">HELLO FRIEND.</p>
+  <h1><span class="line">Ton mot de passe</span><br><span class="line pink">est-il vraiment</span><br><span class="line glitch" data-text="sécurisé ?">sécurisé ?</span></h1>
+  <p class="typed"><span id="typed"></span><span class="caret">▌</span></p>
 
-  <ul id="checks">
-    <li data-check="length">Au moins 12 caractères</li>
-    <li data-check="lower">Une minuscule (a-z)</li>
-    <li data-check="upper">Une majuscule (A-Z)</li>
-    <li data-check="digit">Un chiffre (0-9)</li>
-    <li data-check="symbol">Un symbole (!@#$…)</li>
-    <li data-check="common">Pas un mot de passe courant (123456, password…)</li>
-  </ul>
+  <section class="terminal">
+    <div class="term-head"><span></span><span></span><span></span><b>krx@shadow:~</b></div>
 
-  <button id="random" type="button">🎲 Génère-moi un mot de passe fort</button>
-  <p id="generated"></p>
+    <label for="pwd">> enter_password --check</label>
+    <div class="row">
+      <span class="prompt">$</span>
+      <input type="password" id="pwd" placeholder="tape ton mot de passe..." autocomplete="off">
+      <button id="toggle" type="button">👁</button>
+    </div>
+
+    <div class="score-line">
+      <span class="big"><span id="score">0</span><small>/100</small></span>
+      <div class="bar-wrap">
+        <div class="bar"><div id="fill"></div><div id="scanbar"></div></div>
+        <p id="verdict">_ en attente d'entrée _</p>
+      </div>
+    </div>
+    <p id="time"></p>
+
+    <ul id="checks">
+      <li data-check="length"><span class="box">×</span> Au moins 12 caractères</li>
+      <li data-check="lower"><span class="box">×</span> Une minuscule <em>(a-z)</em></li>
+      <li data-check="upper"><span class="box">×</span> Une majuscule <em>(A-Z)</em></li>
+      <li data-check="digit"><span class="box">×</span> Un chiffre <em>(0-9)</em></li>
+      <li data-check="symbol"><span class="box">×</span> Un symbole <em>(!@#$…)</em></li>
+      <li data-check="common"><span class="box">×</span> Pas un mot de passe courant</li>
+    </ul>
+
+    <button id="random" type="button"><span>GÉNÉRER UN MOT DE PASSE FORT</span></button>
+    <p id="generated"></p>
+    <p class="hint">> tout se passe ici, dans ton navigateur. rien n'est envoyé. rien n'est enregistré.</p>
+  </section>
 
   <footer>
     <p>Par <strong>KRX_404</strong> — Dans l'ombre, je construis ma force. Le sommet, rien de moins.</p>
