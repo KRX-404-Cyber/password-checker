@@ -13,8 +13,8 @@ function resize(){ c.width = innerWidth; c.height = innerHeight; cols = Math.flo
 resize(); addEventListener('resize', resize);
 const chars = '01KRX404$#@<>/\\';
 setInterval(()=>{
-  ctx.fillStyle='rgba(3,3,9,.14)'; ctx.fillRect(0,0,c.width,c.height);
-  ctx.fillStyle='#00ff78'; ctx.font='15px monospace';
+  ctx.fillStyle='rgba(244,246,255,.14)'; ctx.fillRect(0,0,c.width,c.height);
+  ctx.fillStyle='#ff2e88'; ctx.font='15px monospace';
   drops.forEach((y,i)=>{
     ctx.fillText(chars[Math.floor(Math.random()*chars.length)], i*18, y*18);
     if(y*18 > c.height && Math.random() > .98) drops[i]=0;
